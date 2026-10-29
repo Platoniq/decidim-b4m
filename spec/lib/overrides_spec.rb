@@ -24,14 +24,14 @@ checksums = [
     package: "decidim-admin",
     files: {
       # locales
-      "/config/locales/sr-CS.yml" => "fd69e637bd91baf0460121f54a33b1bf"
+      "/config/locales/sr-CS.yml" => "4179578b2cb38d8fd2cc5ec3a1cb7b04"
     }
   },
   {
     package: "decidim-assemblies",
     files: {
       # locales
-      "/config/locales/sr-CS.yml" => "db86c7d28799c324cb558b80ffd331fc"
+      "/config/locales/sr-CS.yml" => "8750f991f24595a6556601636ef1c81e"
     }
   },
   {
@@ -102,13 +102,6 @@ checksums = [
     files: {
       # locales
       "/config/locales/sr-CS.yml" => "a1dc178eedae01c8be4f29d78da7c9d3"
-    }
-  },
-  {
-    package: "decidim-sortitions",
-    files: {
-      # locales
-      "/config/locales/sr-CS.yml" => "4648c80b07421d9e00ababa1d353fd1c"
     }
   },
   {
