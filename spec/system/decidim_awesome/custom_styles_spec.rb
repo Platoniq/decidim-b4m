@@ -7,7 +7,7 @@ describe "Custom styles" do
   let(:organization) { create(:organization) }
   # CHANGE: Use a stronger password to pass Decidim's security validation
   let(:password) { "D3c1d1m_1s_Aw3s0m3!" }
-  let(:user) { create(:user, :confirmed, organization:, password: password, password_confirmation: password) }
+  let(:user) { create(:user, :confirmed, organization:, password:, password_confirmation: password) }
   let!(:participatory_process) { create(:participatory_process, organization:) }
   let!(:config) { create(:awesome_config, organization:, var: :scoped_styles, value: styles) }
   let(:config_helper) { create(:awesome_config, organization:, var: :scoped_style_bar) }

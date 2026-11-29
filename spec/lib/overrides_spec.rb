@@ -129,7 +129,9 @@ checksums = [
 
 describe "Overridden files", type: :view do
   checksums.each do |item|
+    # rubocop:disable RSpec/LeakyLocalVariable -- the gem path is looked up once, when the file loads
     spec = Gem::Specification.find_by_name(item[:package])
+    # rubocop:enable RSpec/LeakyLocalVariable
     item[:files].each do |file, signature|
       next unless spec
 
