@@ -8,6 +8,9 @@ data:
     - 'config/locales/*.%{locale}.yml'
 
 ignore_missing:
+  # decidim_awesome _awesome_config override: keys come from the gems' locales
+  - layouts.decidim.decidim_awesome.awesome_config.*
+  - decidim.blogs.models.post.fields.official_blog_post
   - layouts.decidim.footer.cc_by_license
   - layouts.decidim.footer.decidim_logo
   - layouts.decidim.footer.made_with_open_source
